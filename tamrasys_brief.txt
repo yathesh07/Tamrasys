@@ -1,0 +1,146 @@
+TAMRASYS DIGITAL SOLUTIONS — PROJECT BRIEF FOR CLAUDE CODE
+============================================================
+
+1. COMPANY OVERVIEW
+--------------------
+Tamrasys is a cross-border technology, training and talent partner powering
+the semiconductor, IT and digital economy across India and Malaysia. Founded
+in 2013 and operating for 10+ years, Tamrasys is an MSC Status technology
+company headquartered in Kuala Lumpur (Tamrasys (M) Sdn Bhd), with a delivery
+office in Chennai, India (Tamrasys Digital Solutions Pvt Ltd) and a satellite
+office in the UK. The company delivers accredited vocational training,
+staff augmentation, AI automation, cloud consulting, and broadcast/OTT
+solutions to corporates, government bodies, educational institutions and
+semiconductor companies — combining deep compliance expertise (HRD Corp,
+MOF, TVET) with hands-on vendor management for enterprise partners.
+
+2. ALL 16 TRAINING COURSES (WITH AUDIENCE TAGS)
+------------------------------------------------
+Every course is HRD Corp Claimable, Certificate Provided, and In-House Available.
+
+AI TRAINING (7 courses)
+1. AI-Powered Productivity for Corporate Teams — All departments — 2 Days
+2. Generative AI for Digital Marketing & Social Media — Marketing teams — 2 Days
+3. AI for HR: Smarter Hiring, Engagement & Workforce Planning — HR & L&D teams — 2 Days
+4. AI-Driven Sales Acceleration Programme — Sales teams — 2 Days
+5. AI for Customer Experience & Service Operations — Customer service — 2 Days
+6. AI in Financial Services: Automation & Decision Support — Banking & Finance — 2 Days
+7. AI Business Writing & Communication Masterclass — All professionals — 1 Day
+
+PYTHON TRAINING (3 courses)
+1. Python for Data & AI: From Zero to Job-Ready — Fresh grads, career switchers — 3 Days
+2. Python for Business Automation & Reporting — Non-technical executives — 2 Days
+3. Python for Data Analytics: Hands-On with Real Malaysian Datasets — Analysts, IT staff — 3 Days
+
+TEAM BUILDING & LEADERSHIP (3 courses)
+1. High-Performance Teams: AI-Era Collaboration & Culture Workshop — All teams — 1-2 Days
+2. Leadership Presence & Professional Impact Programme — Executives, managers — 2 Days
+3. Design Thinking & Innovation Workshop for Corporate Teams — Cross-functional teams — 1 Day
+
+CLOUD & IT CONSULTING (3 courses)
+1. Microsoft Azure Fundamentals for Business Leaders — IT heads, C-suite — 2 Days
+2. Cloud Migration Readiness: A Practical Workshop for IT Teams — IT departments — 3 Days
+3. Cybersecurity Essentials for Malaysian Organisations — All IT & compliance — 2 Days
+
+3. BRAND COLOUR RULES (STRICT)
+--------------------------------
+- Vibrant GREEN → logo ONLY. Never used anywhere else (no green buttons,
+  icons, backgrounds, gradients, or dividers outside the wordmark).
+- BLUE + MAGENTA/PURPLE → all accents, overlays, icon highlights, buttons,
+  section backgrounds, gradient elements, badges, links.
+- Background → deep navy or dark charcoal (professional dark base).
+- Text → white / light grey on dark backgrounds.
+- Aesthetic → elegant, corporate, professional, high-contrast, sharp —
+  no generic AI-gradient-blob look, no stock-photo clichés.
+
+Hex reference:
+  Background Navy 950     #080c16
+  Background Navy 900     #0d1526
+  Background Navy 800     #131d33
+  Hairline / Border       #243052
+  Primary Accent Blue     #3e6bf0
+  Blue Light              #7ba0ff
+  Secondary Accent Magenta #d9127e
+  Magenta Light           #ff5cb1
+  Text Primary            #f2f5fa
+  Text Muted              #93a0bd
+  Text Faint              #5c6685
+  Logo Green (LOGO ONLY)  #22c55e / #16a34a
+
+Typography:
+  Display → Space Grotesk (headlines, logo wordmark)
+  Body    → Inter (paragraphs, UI copy)
+  Utility → IBM Plex Mono (badges, labels, durations — "certified document" feel)
+
+4. WEBSITE GOALS & TARGET AUDIENCE
+-------------------------------------
+Goal: Generate qualified leads for training courses and consulting services
+in Malaysia. Primary CTA is always a WhatsApp enquiry (pre-filled message per
+course/service), present in nav, hero, every course card, CTA banner, and a
+floating action button. Secondary CTA: email (info@tamrasys.com).
+
+Target audience (Malaysia corporate buyers):
+- HR Managers / L&D teams — care most about HRD Corp claimability and
+  certification proof
+- IT Heads — care about Cloud/Cybersecurity/Azure training and staff
+  augmentation
+- GLC Procurement Officers — care about MOF/ePerolehan compliance
+  documentation and formal quotations
+
+Tone: Professional, warm, Malaysian corporate context. Plain, confident,
+active-voice copy. Every training-related section must explicitly mention
+"HRD Corp Claimable" in the copy, not just as a badge.
+
+5. HOMEPAGE — 5 PLANNED SECTIONS
+-----------------------------------
+1. HERO — eyebrow ("Malaysia's HRD Corp Training Partner"), headline
+   ("Upskill your team. Claim it back."), subhead, WhatsApp CTA + "View
+   Training Catalogue" CTA, stat row (16 programmes / 100% claimable /
+   10+ years / 2 countries), signature rotating "HRD Corp Claimable" stamp
+   visual.
+2. TRUST BAR — client logo strip (Malaysia Airports, Mindgraph, Vinsys,
+   TSR Cinemax) directly under the hero.
+3. TRAINING CATALOGUE — all 16 courses grouped into 4 category blocks
+   (AI Training / Python Training / Team Building & Leadership / Cloud &
+   IT Consulting), each course card with HRD Claimable / Certificate /
+   In-House badges and a WhatsApp "Enquire" link.
+4. SERVICES + WHY TAMRASYS — secondary services grid (Staff Augmentation,
+   Cloud Consulting, AI & Automation, Broadcast & OTT) paired with a
+   differentiators list (HRD Corp claim handling, in-house or public
+   intake, cross-border delivery bench, consulting beyond the classroom).
+5. CTA BANNER + FOOTER — closing WhatsApp CTA banner ("Ready to claim your
+   training budget?") followed by the full footer (offices, contact,
+   trust signals, copyright).
+
+6. TRUST SIGNALS (MUST BE VISIBLE SITE-WIDE)
+-----------------------------------------------
+- MSC Status Company
+- HRD Corp Registered
+- ePerolehan Ready
+- MOF Registered (Malaysia)
+Display as a top compliance ribbon on every page, repeated in the footer,
+and echoed as badges on every training course card.
+
+7. FOOTER DETAILS
+--------------------
+Malaysia HQ:
+  Q Sentral, Level 35-02 (East Wing)
+  2A, Jalan Stesen Sentral 2
+  KL Sentral, 50470 Kuala Lumpur, Malaysia
+  Tel: +60 16-663 6748
+
+India Office:
+  Tamrasys Digital Solutions Pvt Ltd
+  No.192 Kothari Nagar East, Street Ramapuram
+  Chennai, Tamil Nadu, India
+  Tel: +91 7092411773
+
+UK Office:
+  241 Shakespeare Avenue
+  Hayes, England UB4 5AG
+  Tel: +07459091103
+
+Contact: info@tamrasys.com | www.tamrasys.com
+Primary CTA: WhatsApp +60 16-663 6748
+============================================================
+END OF BRIEF
