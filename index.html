@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tamrasys | Malaysia's HRD Corp Training Partner — AI, Python, Cloud & Leadership Courses</title>
-<meta name="description" content="Tamrasys delivers HRD Corp claimable training in AI, Python, Cloud/IT and Leadership across Malaysia, plus staff augmentation, cloud consulting, AI automation and broadcast/OTT solutions. MSC Status, MOF & ePerolehan registered.">
+<title>HRD Corp Claimable Training Malaysia | AI, Python, Cloud & Leadership | Tamrasys</title>
+<meta name="description" content="HRD Corp Claimable Training Malaysia: Tamrasys delivers certified AI, Python, Cloud/IT and Leadership programmes, plus staff augmentation, cloud consulting, AI automation and broadcast/OTT solutions. MSC Status, MOF & ePerolehan registered.">
 <meta property="og:title" content="Tamrasys | Malaysia's HRD Corp Training Partner">
 <meta property="og:description" content="16 HRD Corp claimable training programmes. Upskill your team. Claim it back.">
 <meta property="og:type" content="website">
@@ -107,7 +107,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0
 .stat-num{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--text-primary);}
 .stat-label{font-family:var(--font-mono);font-size:11px;color:var(--text-faint);letter-spacing:0.05em;margin-top:4px;}
 .stamp{position:absolute;top:80px;right:40px;width:150px;height:150px;border:2px dashed var(--magenta);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);animation:spin 30s linear infinite;background:var(--magenta-tint);}
-.stamp span{font-family:var(--font-mono);font-size:10px;letter-spacing:0.05em;color:var(--magenta-dark);text-transform:uppercase;line-height:1.4;}
+.stamp-logo{width:100%;height:100%;object-fit:contain;border-radius:50%;}
 @keyframes spin{from{transform:rotate(-12deg);}to{transform:rotate(348deg);}}
 @media(max-width:900px){.stamp{display:none;}}
 
@@ -115,6 +115,12 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0
 .trust-bar{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:28px 0;background:var(--bg-soft);}
 .trust-bar .container{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap;}
 .trust-bar .label{font-family:var(--font-mono);font-size:11px;color:var(--text-faint);letter-spacing:0.05em;margin-right:8px;}
+.compliance-row{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:22px 0;}
+.compliance-badge{display:flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--border-strong);border-radius:999px;padding:9px 18px 9px 12px;font-family:var(--font-mono);font-size:11.5px;letter-spacing:0.04em;color:var(--text-primary);font-weight:600;transition:transform .15s,box-shadow .15s;}
+.compliance-badge:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(19,37,28,0.08);}
+.compliance-badge .dot{width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--blue-light));display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.compliance-badge .dot svg{width:11px;height:11px;fill:#fff;}
+.compliance-badge:nth-child(even) .dot{background:linear-gradient(135deg,var(--magenta),var(--magenta-light));}
 .trust-logo{font-family:var(--font-display);font-weight:600;font-size:16px;color:var(--text-muted);opacity:0.9;}
 
 /* Section heading */
@@ -140,13 +146,28 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0
 .course-card .enquire{margin-top:auto;font-size:13px;font-weight:600;color:var(--text-primary);display:flex;align-items:center;gap:6px;padding-top:8px;border-top:1px solid var(--border);}
 .course-card .enquire:hover{color:var(--blue-dark);}
 
+/* Testimonials */
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+@media(max-width:900px){.testimonial-grid{grid-template-columns:1fr;}}
+.testimonial-card{background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px;transition:transform .15s,box-shadow .15s;}
+.testimonial-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(19,37,28,0.08);}
+.testimonial-quote{font-size:14px;color:var(--text-primary);line-height:1.6;font-style:italic;}
+.testimonial-quote::before{content:"\201C";color:var(--magenta);font-size:28px;font-family:Georgia,serif;line-height:0;display:block;margin-bottom:4px;}
+.testimonial-author{display:flex;align-items:center;gap:10px;}
+.testimonial-avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--magenta));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px;flex-shrink:0;}
+.testimonial-author .name{font-size:13px;font-weight:600;color:var(--text-primary);}
+.testimonial-author .role{font-size:12px;color:var(--text-faint);}
+
 /* Services + why */
 .services-why{display:grid;grid-template-columns:1.1fr 0.9fr;gap:40px;}
 @media(max-width:900px){.services-why{grid-template-columns:1fr;}}
 .service-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
-.service-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:20px;}
+.service-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:20px;transition:transform .15s,box-shadow .15s;}
+.service-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(19,37,28,0.08);}
 .service-card h4{font-size:15px;margin-bottom:8px;color:var(--text-primary);}
-.service-card p{font-size:13px;color:var(--text-muted);}
+.service-card p{font-size:13px;color:var(--text-muted);margin-bottom:10px;}
+.service-link{font-size:13px;font-weight:600;color:var(--blue-dark);}
+.service-link:hover{color:var(--magenta-dark);}
 .why-list{background:var(--bg-soft);border:1px solid var(--border);border-radius:12px;padding:28px;}
 .why-list h3{font-size:18px;margin-bottom:20px;color:var(--text-primary);}
 .why-list ul{list-style:none;display:flex;flex-direction:column;gap:16px;}
@@ -170,6 +191,8 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
 .footer-trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
 .footer-bottom{border-top:1px solid var(--border);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
 .footer-bottom p{font-size:12px;color:var(--text-faint);}
+.footer-bottom a{color:var(--text-faint);text-decoration:underline;}
+.footer-bottom a:hover{color:var(--blue-dark);}
 
 /* Floating WhatsApp */
 .fab{position:fixed;bottom:24px;right:24px;z-index:60;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--magenta));display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(13,21,38,0.22);}
@@ -186,6 +209,11 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
   .mobile-toggle{display:flex;}
   .stat-row{grid-template-columns:1fr 1fr;}
   .footer-grid{grid-template-columns:1fr;}
+  .service-grid{grid-template-columns:1fr;}
+  .compliance-row{gap:10px;}
+  .compliance-badge{font-size:11px;padding:8px 14px 8px 10px;}
+  .hero-ctas{gap:10px;}
+  .hero-ctas .btn{flex:1 1 auto;justify-content:center;}
 }
 </style>
 </head>
@@ -198,6 +226,7 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
     <nav>
       <a href="index.html" class="logo"><img src="tamrasys-logo.png" alt="Tamrasys" class="logo-img"></a>
       <div class="nav-links">
+        <a href="index.html">Home</a>
         <a href="#catalogue">Training</a>
         <a href="#services">Services</a>
         <a href="about.html">About</a>
@@ -210,6 +239,7 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
       <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
     </nav>
     <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
       <a href="#catalogue">Training</a>
       <a href="#services">Services</a>
       <a href="about.html">About</a>
@@ -224,7 +254,7 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
 
 <section class="hero">
   <div class="container">
-    <div class="stamp"><span>HRD Corp<br>Claimable<br>★ 2026 ★</span></div>
+    <div class="stamp"><img src="hrd-corp-claimable-logo.jpeg" alt="HRD Corp Claimable" class="stamp-logo"></div>
     <div class="hero-inner">
       <span class="eyebrow">● Malaysia's HRD Corp Training Partner</span>
       <h1>Upskill your team. <span class="accent">Claim it back.</span></h1>
@@ -232,6 +262,7 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
       <div class="hero-ctas">
         <a href="https://wa.me/60166636748?text=Hi%20Tamrasys%2C%20I%27d%20like%20to%20enquire%20about%20your%20training%20programmes." class="btn btn-primary" target="_blank" rel="noopener">WhatsApp Enquiry</a>
         <a href="#catalogue" class="btn btn-outline">View Training Catalogue</a>
+        <a href="tamrasys-training-catalogue.pdf" class="btn btn-outline" download>Download Catalogue (PDF)</a>
       </div>
       <div class="stat-row">
         <div><div class="stat-num" data-count="16">0</div><div class="stat-label">Programmes</div></div>
@@ -250,6 +281,12 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
     <span class="trust-logo">Mindgraph</span>
     <span class="trust-logo">Vinsys</span>
     <span class="trust-logo">TSR Cinemax</span>
+  </div>
+  <div class="compliance-row reveal">
+    <span class="compliance-badge"><span class="dot"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.5-1.5z"/></svg></span>MSC Status</span>
+    <span class="compliance-badge"><span class="dot"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.5-1.5z"/></svg></span>HRD Corp Registered</span>
+    <span class="compliance-badge"><span class="dot"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.5-1.5z"/></svg></span>MOF Registered</span>
+    <span class="compliance-badge"><span class="dot"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.5-1.5z"/></svg></span>ePerolehan Ready</span>
   </div>
 </div>
 
@@ -289,10 +326,12 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
           <h2>Services</h2>
         </div>
         <div class="service-grid">
-          <div class="service-card reveal"><h4>Staff Augmentation</h4><p>Cross-border delivery bench across Malaysia and India for scaling teams fast.</p></div>
-          <div class="service-card reveal" style="transition-delay:.08s;"><h4>Cloud Consulting</h4><p>Azure and cloud migration advisory for IT teams and C-suite leaders.</p></div>
-          <div class="service-card reveal" style="transition-delay:.16s;"><h4>AI &amp; Automation</h4><p>Practical AI adoption and workflow automation for corporate teams.</p></div>
-          <div class="service-card reveal" style="transition-delay:.24s;"><h4>Broadcast &amp; OTT</h4><p>End-to-end broadcast and streaming platform solutions.</p></div>
+          <div class="service-card reveal"><h4>Staff Augmentation</h4><p>Cross-border delivery bench across Malaysia and India for scaling teams fast.</p><a href="staff-augmentation.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.06s;"><h4>Cloud Consulting</h4><p>Azure and cloud migration advisory for IT teams and C-suite leaders.</p><a href="cloud-consulting.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.12s;"><h4>AI &amp; Automation</h4><p>Practical AI adoption and workflow automation for corporate teams.</p><a href="ai-automation.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.18s;"><h4>IT Consulting</h4><p>Systems analysis, custom development and integration, end to end.</p><a href="it-consulting.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.24s;"><h4>Business Consultancy</h4><p>Market entry and growth strategy for cross-border expansion.</p><a href="business-consultancy.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.3s;"><h4>Broadcast &amp; OTT</h4><p>End-to-end broadcast and streaming platform solutions.</p><a href="ott-broadcast.html" class="service-link">Learn more →</a></div>
         </div>
       </div>
       <div id="why">
@@ -305,6 +344,38 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
             <li>Consulting expertise that goes beyond the classroom — cloud, AI, broadcast</li>
             <li>MSC Status, MOF and ePerolehan registered for GLC-ready compliance</li>
           </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="testimonials" style="background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="mono">What Clients Say</span>
+      <h2>Trusted by teams across Malaysia and beyond</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal">
+        <p class="testimonial-quote">The HRD Corp claim process was completely handled for us — our team just showed up and learned. Made budgeting for training so much easier.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">HR</div>
+          <div><div class="name">L&amp;D Manager</div><div class="role">Manufacturing GLC, Klang Valley</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="transition-delay:.08s;">
+        <p class="testimonial-quote">Practical, hands-on and relevant to our actual work — not generic slides. The AI training changed how our marketing team operates day to day.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">MK</div>
+          <div><div class="name">Marketing Director</div><div class="role">Financial Services, Kuala Lumpur</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="transition-delay:.16s;">
+        <p class="testimonial-quote">Tamrasys placed two developers on our project within a week. Cross-border delivery that actually worked seamlessly with our in-house team.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">IT</div>
+          <div><div class="name">IT Project Lead</div><div class="role">Technology Sector</div></div>
         </div>
       </div>
     </div>
@@ -368,8 +439,8 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Tamrasys (M) Sdn Bhd / Tamrasys Digital Solutions Pvt Ltd. All rights reserved.</p>
-      <p>MSC Status · HRD Corp Registered · MOF Registered · ePerolehan Ready</p>
+      <p>© 2026 Tamrasys (M) Sdn Bhd / Tamrasys Digital Solutions Pvt Ltd. All rights reserved. Company Reg. No.: [to be provided]</p>
+      <p><a href="privacy-policy.html">Privacy Policy</a> · MSC Status · HRD Corp Registered · MOF Registered · ePerolehan Ready</p>
     </div>
   </div>
 </footer>

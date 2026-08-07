@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staff Augmentation Malaysia & India | Tamrasys</title>
+<meta name="description" content="Tamrasys staff augmentation: scale your technology and operations teams fast with a cross-border delivery bench across Malaysia and India. Flexible, vetted, ready to deploy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#ffffff;--bg-soft:#eefaf3;--bg-card:#ffffff;--border:#d7ece0;--border-strong:#b3dcc4;
+  --blue:#0fa85a;--blue-dark:#0b7d43;--blue-light:#3ddb85;--blue-tint:#dcf9e9;
+  --magenta:#ec1489;--magenta-dark:#c00e6e;--magenta-light:#ff6bc4;--magenta-tint:#fde3f2;
+  --text-primary:#13251c;--text-muted:#4a655a;--text-faint:#7e9789;--logo-green:#0fa85a;
+  --font-display:'Plus Jakarta Sans',sans-serif;--font-body:'Inter',sans-serif;--font-mono:'IBM Plex Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--text-primary);font-family:var(--font-body);line-height:1.6;}
+a{color:inherit;text-decoration:none;}
+.container{max-width:1160px;margin:0 auto;padding:0 24px;}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;letter-spacing:-0.01em;}
+.mono{font-family:var(--font-mono);text-transform:uppercase;letter-spacing:0.06em;font-size:12px;}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--blue),var(--magenta));z-index:100;transition:width .1s linear;}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,0.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);transition:background .2s ease,box-shadow .2s ease;}
+header.scrolled{background:rgba(255,255,255,0.97);box-shadow:0 4px 20px rgba(19,37,28,0.06);}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;}
+.logo{display:flex;align-items:center;transition:transform .2s ease;}
+.logo:hover{transform:scale(1.03);}
+.logo-img{height:32px;width:auto;display:block;}
+.nav-links{display:flex;gap:28px;align-items:center;}
+.nav-links a{font-size:14px;font-weight:500;color:var(--text-muted);position:relative;padding-bottom:2px;}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--magenta));transition:width .25s ease;border-radius:2px;}
+.nav-links a:hover,.nav-links a.active{color:var(--text-primary);}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:8px;font-weight:600;font-size:14px;border:1px solid transparent;transition:transform .15s,box-shadow .15s;position:relative;overflow:hidden;}
+.btn-primary{background:linear-gradient(120deg,var(--blue),var(--magenta),var(--blue));background-size:220% 100%;background-position:0% 0%;color:#fff;box-shadow:0 6px 18px rgba(15,168,90,0.28);transition:background-position .5s ease,transform .15s,box-shadow .15s;}
+.btn-primary:hover{background-position:100% 0%;transform:translateY(-1px);}
+.btn-primary::before{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,0.35),transparent);transform:skewX(-20deg);transition:left .6s ease;}
+.btn-primary:hover::before{left:130%;}
+.btn-outline{border-color:var(--border-strong);color:var(--text-primary);background:var(--white);}
+.btn-outline:hover{border-color:var(--blue);color:var(--blue-dark);}
+.nav-cta{display:flex;gap:12px;align-items:center;}
+.mobile-toggle{display:none;background:none;border:1px solid var(--border-strong);border-radius:8px;color:var(--text-primary);font-size:20px;width:40px;height:40px;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;}
+.mobile-menu{display:none;flex-direction:column;gap:2px;padding:12px 0 20px;border-top:1px solid var(--border);margin-top:4px;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{padding:12px 4px;font-size:15px;font-weight:500;color:var(--text-muted);border-bottom:1px solid var(--border);}
+.mobile-menu a:last-of-type{border-bottom:none;}
+.mobile-menu a:hover{color:var(--text-primary);}
+.mobile-cta{display:flex;gap:10px;margin-top:14px;}
+.mobile-cta .btn{flex:1;justify-content:center;}
+.breadcrumb{font-size:13px;color:var(--text-faint);padding:16px 0 0;}
+.breadcrumb a{color:var(--blue-dark);font-weight:500;}
+.page-hero{padding:48px 0 48px;position:relative;overflow:hidden;}
+.page-hero::before{content:"";position:absolute;top:-220px;right:-160px;width:600px;height:600px;background:radial-gradient(circle,rgba(236,20,137,0.08),transparent 70%);pointer-events:none;animation:float-a 16s ease-in-out infinite;}
+@keyframes float-a{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(-30px,25px) scale(1.08);}}
+@media(prefers-reduced-motion:reduce){.page-hero::before{animation:none;}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--blue-tint);border:1px solid var(--border);color:var(--blue-dark);padding:6px 14px;border-radius:999px;font-family:var(--font-mono);font-size:11px;letter-spacing:0.06em;margin-bottom:20px;}
+.page-hero h1{font-size:clamp(30px,4.2vw,46px);line-height:1.1;margin-bottom:16px;position:relative;z-index:1;max-width:680px;}
+.page-hero p{font-size:17px;color:var(--text-muted);max-width:640px;position:relative;z-index:1;margin-bottom:28px;}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;position:relative;z-index:1;}
+.section{padding:56px 0;}
+.section-head{max-width:640px;margin-bottom:32px;}
+.section-head .mono{color:var(--magenta-dark);margin-bottom:12px;display:block;}
+.section-head h2{font-size:clamp(24px,3.2vw,32px);margin-bottom:12px;}
+.section-head p{color:var(--text-muted);font-size:16px;}
+.reveal{opacity:0;transform:translateY(32px) scale(.97);transition:opacity .7s cubic-bezier(.16,.8,.24,1),transform .7s cubic-bezier(.16,.8,.24,1);}
+.reveal.visible{opacity:1;transform:translateY(0) scale(1);}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}}
+.problem-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+@media(max-width:700px){.problem-list{grid-template-columns:1fr;}}
+.problem-card{background:var(--bg-soft);border:1px solid var(--border);border-radius:12px;padding:20px;font-size:14px;color:var(--text-muted);display:flex;gap:12px;}
+.problem-card::before{content:"✕";color:var(--magenta-dark);font-weight:700;flex-shrink:0;}
+.offer-list{display:flex;flex-direction:column;gap:14px;}
+.offer-item{display:flex;gap:14px;align-items:flex-start;padding:18px;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;}
+.offer-item .num{font-family:var(--font-mono);font-size:12px;color:var(--blue-dark);background:var(--blue-tint);width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-weight:600;}
+.offer-item h4{font-size:15px;margin-bottom:4px;}
+.offer-item p{font-size:13px;color:var(--text-muted);}
+.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+@media(max-width:800px){.benefit-grid{grid-template-columns:1fr;}}
+.benefit-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:22px;transition:transform .15s,box-shadow .15s;}
+.benefit-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(19,37,28,0.08);}
+.benefit-card h4{font-size:15px;margin-bottom:8px;}
+.benefit-card p{font-size:13px;color:var(--text-muted);}
+.cta-banner{margin:0 24px;border-radius:20px;background:linear-gradient(135deg,var(--blue-tint),var(--magenta-tint));border:1px solid var(--border);padding:56px 40px;text-align:center;}
+.cta-banner h2{font-size:clamp(24px,3.2vw,32px);margin-bottom:12px;}
+.cta-banner p{color:var(--text-muted);margin-bottom:24px;}
+footer{padding:56px 0 32px;background:var(--bg-soft);border-top:1px solid var(--border);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px;}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+.footer-col h4{font-family:var(--font-mono);font-size:11px;letter-spacing:0.05em;color:var(--text-faint);text-transform:uppercase;margin-bottom:16px;}
+.footer-col p,.footer-col a{font-size:13px;color:var(--text-muted);display:block;margin-bottom:6px;}
+.footer-col a:hover{color:var(--blue-dark);}
+.footer-trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+.badge{font-family:var(--font-mono);font-size:10px;letter-spacing:0.04em;padding:4px 8px;border-radius:6px;background:var(--blue-tint);border:1px solid var(--border);color:var(--blue-dark);}
+.badge.magenta{background:var(--magenta-tint);color:var(--magenta-dark);}
+.footer-bottom{border-top:1px solid var(--border);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.footer-bottom p{font-size:12px;color:var(--text-faint);}
+.footer-bottom a{color:var(--text-faint);text-decoration:underline;}
+.footer-bottom a:hover{color:var(--blue-dark);}
+.fab{position:fixed;bottom:24px;right:24px;z-index:60;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--magenta));display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(13,21,38,0.22);}
+.fab svg{width:28px;height:28px;fill:#fff;}
+@media(max-width:800px){.nav-links{display:none;}.nav-cta{display:none;}.mobile-toggle{display:flex;}.footer-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header><div class="container"><nav>
+  <a href="index.html" class="logo"><img src="tamrasys-logo.png" alt="Tamrasys" class="logo-img"></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="index.html#catalogue">Training</a>
+    <a href="index.html#services" class="active">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <a href="mailto:info@tamrasys.com" class="btn btn-outline">Email Us</a>
+    <a href="https://wa.me/60166636748?text=Hi%20Tamrasys%2C%20I%27d%20like%20to%20enquire%20about%20Staff%20Augmentation." class="btn btn-primary" target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="index.html#catalogue">Training</a>
+  <a href="index.html#services">Services</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-cta">
+    <a href="mailto:info@tamrasys.com" class="btn btn-outline">Email Us</a>
+    <a href="https://wa.me/60166636748?text=Hi%20Tamrasys%2C%20I%27d%20like%20to%20enquire%20about%20Staff%20Augmentation." class="btn btn-primary" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</div>
+</div></header>
+
+<div class="container breadcrumb"><a href="index.html">Home</a> / <a href="index.html#services">Services</a> / Staff Augmentation</div>
+
+<section class="page-hero"><div class="container">
+  <span class="eyebrow">● Services — Staff Augmentation</span>
+  <h1>Scale your team fast with a cross-border delivery bench</h1>
+  <p>Need skilled developers, analysts or project talent without the long hiring cycle? Tamrasys places vetted, ready-to-deploy professionals from our Malaysia and India delivery bench directly into your team — for short-term surges or long-term capacity.</p>
+  <div class="hero-ctas">
+    <a href="https://wa.me/60166636748?text=Hi%20Tamrasys%2C%20I%27d%20like%20a%20quotation%20for%20Staff%20Augmentation." class="btn btn-primary" target="_blank" rel="noopener">Get a Quotation</a>
+    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head">
+    <span class="mono">The Challenge</span>
+    <h2>Hiring the right tech talent takes too long</h2>
+  </div>
+  <div class="problem-list">
+    <div class="problem-card">Open roles sit unfilled for months while projects stall</div>
+    <div class="problem-card">Local hiring costs and headcount overhead limit flexibility</div>
+    <div class="problem-card">Short-term projects don't justify permanent hires</div>
+    <div class="problem-card">Hard to find specialised skills (cloud, AI, data) on short notice</div>
+  </div>
+</div></section>
+
+<section class="section" style="background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border);"><div class="container">
+  <div class="section-head">
+    <span class="mono">What We Offer</span>
+    <h2>Ready-to-deploy talent, cross-border</h2>
+  </div>
+  <div class="offer-list">
+    <div class="offer-item"><span class="num">1</span><div><h4>Vetted developers &amp; analysts</h4><p>Pre-screened technical talent across software development, data, cloud and QA from our Malaysia and Chennai delivery bench.</p></div></div>
+    <div class="offer-item"><span class="num">2</span><div><h4>Flexible engagement models</h4><p>Short-term project surges, long-term embedded staff, or dedicated pods — scoped to your budget and timeline.</p></div></div>
+    <div class="offer-item"><span class="num">3</span><div><h4>Fast deployment</h4><p>Typical placement within 1-2 weeks of role confirmation, backed by our existing bench of pre-vetted professionals.</p></div></div>
+    <div class="offer-item"><span class="num">4</span><div><h4>Full compliance handling</h4><p>We manage contracts, payroll and compliance so your team can focus on delivery, not admin.</p></div></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head">
+    <span class="mono">Benefits</span>
+    <h2>Why clients choose Tamrasys</h2>
+  </div>
+  <div class="benefit-grid">
+    <div class="benefit-card"><h4>Lower cost, same quality</h4><p>Access skilled talent from our India delivery bench at a fraction of local hiring cost.</p></div>
+    <div class="benefit-card"><h4>No long-term commitment</h4><p>Scale up or down as your project needs change, without severance or notice-period friction.</p></div>
+    <div class="benefit-card"><h4>Proven delivery bench</h4><p>10+ years of cross-border delivery experience across IT, training and broadcast projects.</p></div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-bottom:0;"><div class="container">
+  <div class="cta-banner">
+    <h2>Need to scale your team this quarter?</h2>
+    <p>Tell us the roles and timeline — we'll respond with candidate profiles and a quotation within 2 business days.</p>
+    <a href="https://wa.me/60166636748?text=Hi%20Tamrasys%2C%20I%27d%20like%20a%20quotation%20for%20Staff%20Augmentation." class="btn btn-primary" target="_blank" rel="noopener">WhatsApp +60 16-663 6748</a>
+  </div>
+</div></section>
+
+<footer style="margin-top:56px;"><div class="container">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>Tamrasys</h4>
+      <p style="margin-bottom:16px;">Cross-border technology, training and talent partner powering the semiconductor, IT and digital economy across India and Malaysia.</p>
+      <div class="footer-trust">
+        <span class="badge">MSC Status</span><span class="badge">HRD Corp Registered</span>
+        <span class="badge magenta">MOF Registered</span><span class="badge magenta">ePerolehan Ready</span>
+      </div>
+      <div style="display:flex;gap:14px;margin-top:16px;flex-wrap:wrap;">
+        <a href="https://www.facebook.com/p/Tamrasys-Sdn-Bhd-100063762266844/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://twitter.com/tamrasystech" target="_blank" rel="noopener">X</a>
+        <a href="https://www.instagram.com/tamrasys_technologies/?hl=en" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://in.linkedin.com/company/tamrasys" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.youtube.com/@tamrasys3725" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Malaysia HQ</h4>
+      <p>Q Sentral, Level 35-02 (East Wing)</p><p>2A, Jalan Stesen Sentral 2</p><p>KL Sentral, 50470 Kuala Lumpur</p><p>Tel: +60 16-663 6748</p>
+    </div>
+    <div class="footer-col"><h4>India Office</h4>
+      <p>Tamrasys Digital Solutions Pvt Ltd</p><p>No.192 Kothari Nagar East, Street Ramapuram</p><p>Chennai, Tamil Nadu, India</p><p>Tel: +91 7092411773</p>
+    </div>
+    <div class="footer-col"><h4>UK Office</h4>
+      <p>241 Shakespeare Avenue</p><p>Hayes, England UB4 5AG</p><p>Tel: +07459091103</p>
+      <h4 style="margin-top:20px;">Contact</h4>
+      <a href="mailto:info@tamrasys.com">info@tamrasys.com</a><a href="index.html">www.tamrasys.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Tamrasys (M) Sdn Bhd / Tamrasys Digital Solutions Pvt Ltd. All rights reserved. Company Reg. No.: [to be provided]</p>
+    <p><a href="privacy-policy.html">Privacy Policy</a> · MSC Status · HRD Corp Registered · MOF Registered · ePerolehan Ready</p>
+  </div>
+</div></footer>
+
+<a href="https://wa.me/60166636748?text=Hi%20Tamrasys%2C%20I%27d%20like%20to%20enquire%20about%20Staff%20Augmentation." class="fab" target="_blank" rel="noopener" aria-label="WhatsApp Enquiry">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.83 14.13c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.6-2.91-1.26-4.81-4.18-4.96-4.37-.15-.2-1.19-1.58-1.19-3.01 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2.01.9 2.15.07.15.12.32.02.52-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2 1.11.99 2.05 1.3 2.34 1.44.29.15.46.13.63-.08.17-.2.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.13.07.75-.17 1.43z"/></svg>
+</a>
+
+<script>
+const scrollProgress = document.getElementById('scrollProgress');
+const siteHeader = document.querySelector('header');
+function onScroll() {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+  if (scrollProgress) scrollProgress.style.width = pct + '%';
+  if (siteHeader) siteHeader.classList.toggle('scrolled', scrollTop > 12);
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+const mobileToggle = document.getElementById('mobileToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+if (mobileToggle && mobileMenu) {
+  mobileToggle.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    mobileToggle.setAttribute('aria-expanded', isOpen);
+    mobileToggle.textContent = isOpen ? '✕' : '☰';
+  });
+  mobileMenu.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      mobileToggle.setAttribute('aria-expanded', 'false');
+      mobileToggle.textContent = '☰';
+    });
+  });
+}
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+</script>
+
+</body>
+</html>
