@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="tamrasys-logo.png">
 <title>Privacy Policy | Tamrasys</title>
 <meta name="description" content="Tamrasys Privacy Policy — how we collect, use and protect your personal data across our training, consulting and staff augmentation services.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,6 +68,10 @@ footer{padding:56px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
 .footer-bottom p{font-size:12px;color:var(--text-faint);}
 .footer-bottom a{font-size:12px;color:var(--text-faint);}
 .footer-bottom a:hover{color:var(--blue-dark);}
+
+/* 3D interactive touches */
+.btn-primary{transform-style:preserve-3d;}
+.btn-primary:active{transform:scale(.96)!important;}
 </style>
 </head>
 <body>
@@ -76,7 +81,7 @@ footer{padding:56px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
 <header>
   <nav>
     <a href="index.html" class="logo"><img src="tamrasys-logo.png" alt="Tamrasys" class="logo-img"></a>
-    <a href="https://wa.me/60166636748?text=Hi%20Tamrasys%2C%20I%27d%20like%20to%20enquire%20about%20your%20training%20programmes." class="btn btn-primary" target="_blank" rel="noopener">WhatsApp Us</a>
+    <a href="https://wa.me/601118591383?text=Hi%20Tamrasys%2C%20I%27d%20like%20to%20enquire%20about%20your%20training%20programmes." class="btn btn-primary" target="_blank" rel="noopener">WhatsApp Us</a>
   </nav>
 </header>
 
@@ -117,7 +122,7 @@ footer{padding:56px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
     <p>You may request access to, correction of, or deletion of your personal data held by us at any time by contacting <a href="mailto:info@tamrasys.com" style="color:var(--blue-dark);font-weight:600;">info@tamrasys.com</a>.</p>
 
     <h2>Contact Us</h2>
-    <p>For questions about this Privacy Policy, please contact us at info@tamrasys.com or WhatsApp +60 16-663 6748.</p>
+    <p>For questions about this Privacy Policy, please contact us at info@tamrasys.com or WhatsApp +60 11-1859 1383.</p>
   </div>
 </section>
 
@@ -140,6 +145,42 @@ function onScroll() {
 }
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
+</script>
+
+
+<script>
+(function(){
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion && window.innerWidth > 700) {
+    var tiltEls = document.querySelectorAll('.service-card, .benefit-card, .course-card, .course-item, .testimonial-card, .compliance-card, .problem-card, .offer-item');
+    tiltEls.forEach(function(card){
+      card.style.transformStyle = 'preserve-3d';
+      card.style.willChange = 'transform';
+      card.addEventListener('mousemove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        var rotateY = x * 8;
+        var rotateX = -y * 8;
+        card.style.transform = 'perspective(700px) rotateX(' + rotateX.toFixed(2) + 'deg) rotateY(' + rotateY.toFixed(2) + 'deg) translateY(-4px) translateZ(6px)';
+      });
+      card.addEventListener('mouseleave', function(){
+        card.style.transform = '';
+      });
+    });
+    document.querySelectorAll('.btn-primary').forEach(function(btn){
+      btn.addEventListener('mousemove', function(e){
+        var r = btn.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        btn.style.transform = 'translate(' + (x*5).toFixed(1) + 'px,' + (y*5 - 1).toFixed(1) + 'px)';
+      });
+      btn.addEventListener('mouseleave', function(){
+        btn.style.transform = '';
+      });
+    });
+  }
+})();
 </script>
 
 </body>
