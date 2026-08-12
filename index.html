@@ -92,8 +92,8 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0
 
 /* Hero */
 .hero{padding:96px 0 72px;position:relative;overflow:hidden;background:
-    linear-gradient(115deg,rgba(255,255,255,0.97) 0%,rgba(255,255,255,0.93) 38%,rgba(255,255,255,0.72) 68%,rgba(255,255,255,0.55) 100%),
-    url('hero-bg.png') center 30%/cover no-repeat,
+    linear-gradient(115deg,rgba(255,255,255,0.97) 0%,rgba(255,255,255,0.94) 38%,rgba(255,255,255,0.85) 68%,rgba(255,255,255,0.78) 100%),
+    url('hero-bg-clean.png') center 30%/cover no-repeat,
     var(--white);
   background-blend-mode:normal;}
 .hero::before{content:"";position:absolute;top:-220px;right:-160px;width:600px;height:600px;background:radial-gradient(circle,rgba(224,21,127,0.1),transparent 70%);pointer-events:none;animation:float-a 16s ease-in-out infinite;}
@@ -312,6 +312,40 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
   </div>
 </div>
 
+<section class="section" id="services" style="background:var(--bg-soft);border-bottom:1px solid var(--border);padding-top:64px;padding-bottom:64px;">
+  <div class="container">
+    <div class="services-why">
+      <div>
+        <div class="section-head reveal" style="margin-bottom:24px;">
+          <span class="mono">Beyond the Classroom</span>
+          <h2 style="font-size:clamp(28px,3.6vw,38px);">Consulting &amp; Technology Services</h2>
+          <p>Training is only part of what we do — Tamrasys is a full delivery partner for staff augmentation, cloud, AI and broadcast technology across Malaysia, India and the UK.</p>
+        </div>
+        <div class="service-grid">
+          <div class="service-card reveal"><h4>Staff Augmentation</h4><p>Cross-border delivery bench across Malaysia and India for scaling teams fast.</p><a href="staff-augmentation.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.06s;"><h4>Cloud Consulting</h4><p>Azure and cloud migration advisory for IT teams and C-suite leaders.</p><a href="cloud-consulting.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.12s;"><h4>AI &amp; Automation</h4><p>Practical AI adoption and workflow automation for corporate teams.</p><a href="ai-automation.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.18s;"><h4>IT Consulting</h4><p>Systems analysis, custom development and integration, end to end.</p><a href="it-consulting.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.24s;"><h4>Business Consultancy</h4><p>Market entry and growth strategy for cross-border expansion.</p><a href="business-consultancy.html" class="service-link">Learn more →</a></div>
+          <div class="service-card reveal" style="transition-delay:.3s;"><h4>Broadcast &amp; OTT</h4><p>End-to-end broadcast and streaming platform solutions.</p><a href="ott-broadcast.html" class="service-link">Learn more →</a></div>
+        </div>
+      </div>
+      <div id="why">
+        <div class="why-list reveal">
+          <h3>Why Tamrasys</h3>
+          <ul>
+            <li>Full HRD Corp claim handling — we manage the paperwork, you claim 100%</li>
+            <li>In-house or public intake scheduling to fit your team's calendar</li>
+            <li>Cross-border delivery bench across Malaysia, India and the UK</li>
+            <li>Consulting expertise that goes beyond the classroom — cloud, AI, broadcast</li>
+            <li>MSC Status, MOF and ePerolehan registered for GLC-ready compliance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="catalogue">
   <div class="container">
     <div class="section-head reveal">
@@ -335,39 +369,6 @@ footer{padding:72px 0 32px;background:var(--bg-soft);border-top:1px solid var(--
     <div class="category-block reveal">
       <div class="category-title"><h3>Cloud &amp; IT Consulting</h3><span class="mono">3 courses</span><a href="training-cloud-it.html" style="margin-left:auto;font-size:13px;font-weight:600;color:var(--blue-dark);">View all →</a></div>
       <div class="course-grid" id="cloud-courses"></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="services">
-  <div class="container">
-    <div class="services-why">
-      <div>
-        <div class="section-head reveal" style="margin-bottom:24px;">
-          <span class="mono">Beyond the Classroom</span>
-          <h2>Services</h2>
-        </div>
-        <div class="service-grid">
-          <div class="service-card reveal"><h4>Staff Augmentation</h4><p>Cross-border delivery bench across Malaysia and India for scaling teams fast.</p><a href="staff-augmentation.html" class="service-link">Learn more →</a></div>
-          <div class="service-card reveal" style="transition-delay:.06s;"><h4>Cloud Consulting</h4><p>Azure and cloud migration advisory for IT teams and C-suite leaders.</p><a href="cloud-consulting.html" class="service-link">Learn more →</a></div>
-          <div class="service-card reveal" style="transition-delay:.12s;"><h4>AI &amp; Automation</h4><p>Practical AI adoption and workflow automation for corporate teams.</p><a href="ai-automation.html" class="service-link">Learn more →</a></div>
-          <div class="service-card reveal" style="transition-delay:.18s;"><h4>IT Consulting</h4><p>Systems analysis, custom development and integration, end to end.</p><a href="it-consulting.html" class="service-link">Learn more →</a></div>
-          <div class="service-card reveal" style="transition-delay:.24s;"><h4>Business Consultancy</h4><p>Market entry and growth strategy for cross-border expansion.</p><a href="business-consultancy.html" class="service-link">Learn more →</a></div>
-          <div class="service-card reveal" style="transition-delay:.3s;"><h4>Broadcast &amp; OTT</h4><p>End-to-end broadcast and streaming platform solutions.</p><a href="ott-broadcast.html" class="service-link">Learn more →</a></div>
-        </div>
-      </div>
-      <div id="why">
-        <div class="why-list reveal">
-          <h3>Why Tamrasys</h3>
-          <ul>
-            <li>Full HRD Corp claim handling — we manage the paperwork, you claim 100%</li>
-            <li>In-house or public intake scheduling to fit your team's calendar</li>
-            <li>Cross-border delivery bench across Malaysia, India and the UK</li>
-            <li>Consulting expertise that goes beyond the classroom — cloud, AI, broadcast</li>
-            <li>MSC Status, MOF and ePerolehan registered for GLC-ready compliance</li>
-          </ul>
-        </div>
-      </div>
     </div>
   </div>
 </section>
